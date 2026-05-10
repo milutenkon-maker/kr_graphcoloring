@@ -1,0 +1,16 @@
+﻿Граф,Алгоритм,Коректно,Кольорів,Вузлів дерева,Кроків,"Час, мс"
+P5,GreedyColoring,True,2,0,7,< 1
+P5,BacktrackingMRV,True,2,6,7,< 1
+P5,BacktrackingDegree,True,2,6,7,< 1
+C5,GreedyColoring,True,3,0,7,< 1
+C5,BacktrackingMRV,True,3,6,7,< 1
+C5,BacktrackingDegree,True,3,6,7,< 1
+K4,GreedyColoring,True,4,0,6,< 1
+K4,BacktrackingMRV,True,4,5,6,< 1
+K4,BacktrackingDegree,True,4,5,6,< 1
+W6,GreedyColoring,True,3,0,9,< 1
+W6,BacktrackingMRV,True,3,8,9,< 1
+W6,BacktrackingDegree,True,3,8,9,< 1
+Петерсена,GreedyColoring,True,3,0,12,< 1
+Петерсена,BacktrackingMRV,True,3,11,12,< 1
+Петерсена,BacktrackingDegree,True,3,11,12,< 1
